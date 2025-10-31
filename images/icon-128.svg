@@ -1,0 +1,19 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#479FFA;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#4EBE96;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E6E7A3;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Dark background circle -->
+  <circle cx="64" cy="64" r="64" fill="#0B0B0F"/>
+  
+  <!-- Inner gradient circle -->
+  <circle cx="64" cy="64" r="52" fill="url(#grad)" opacity="0.15"/>
+  
+  <!-- Letter O with gradient -->
+  <text x="64" y="88" font-family="Arial, sans-serif" font-size="72" font-weight="bold" 
+        text-anchor="middle" fill="url(#grad)">O</text>
+</svg>

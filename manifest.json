@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Oscura",
+  "description": "A sophisticated dark theme with elegant accent colors - Oscura for Chrome",
+  "icons": {
+    "128": "images/icon-128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [11, 11, 15],
+      "frame_inactive": [19, 20, 25],
+      "frame_incognito": [11, 11, 15],
+      "frame_incognito_inactive": [19, 20, 25],
+
+      "toolbar": [19, 20, 25],
+
+      "tab_text": [230, 230, 230],
+      "tab_background_text": [134, 143, 151],
+
+      "bookmark_text": [230, 230, 230],
+
+      "ntp_background": [11, 11, 15],
+      "ntp_text": [230, 230, 230],
+      "ntp_link": [78, 190, 150],
+      "ntp_header": [70, 159, 250],
+      "ntp_section": [19, 20, 25],
+      "ntp_section_text": [230, 230, 230],
+      "ntp_section_link": [78, 190, 150],
+
+      "button_background": [44, 44, 49]
+    },
+
+    "tints": {
+      "buttons": [-1, 0.5, 0.7],
+      "frame": [-1, -1, -1],
+      "frame_inactive": [-1, -1, -1],
+      "background_tab": [-1, 0.3, 0.5]
+    },
+
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+# Chrome generated files
+Cached Theme.pak
+*.pak
+
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
